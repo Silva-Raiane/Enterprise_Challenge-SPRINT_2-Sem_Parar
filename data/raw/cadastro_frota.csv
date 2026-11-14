@@ -1,0 +1,31 @@
+id_veiculo,placa,modelo,tipo,porte,perfil_uso,grupo_benchmark,combustivel,ano_fabricacao,capacidade_tanque_l,km_inicial
+VEI-001,DKQ8U13,Peugeot Partner,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2022,55,125261
+VEI-002,ZSR7Y97,Fiat Fiorino,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2018,55,36161
+VEI-003,DJD7A75,Fiat Fiorino,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2021,55,80932
+VEI-004,LLZ6X81,Peugeot Partner,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2020,55,38505
+VEI-005,RRJ4O29,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2018,55,111690
+VEI-006,LON1M98,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2024,55,45526
+VEI-007,NQZ9P68,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2024,55,125091
+VEI-008,SPQ8Z09,Fiat Fiorino,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2024,55,48816
+VEI-009,BWQ1W96,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2019,55,141383
+VEI-010,HDU7V78,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2022,55,120402
+VEI-011,VJR8W76,Renault Kangoo,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2019,55,92168
+VEI-012,IAB2U97,Peugeot Partner,Utilitario leve,Leve,Urbano,LEVE_URBANO,Gasolina,2021,55,109355
+VEI-013,GIW7O87,Mercedes Accelo 815,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2022,150,23813
+VEI-014,JKO1O84,Mercedes Accelo 815,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2019,150,126614
+VEI-015,XPC4P51,VW Delivery 9.170,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2023,150,122822
+VEI-016,EOA1A79,Iveco Daily 35-150,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2024,150,36775
+VEI-017,TZG3D90,Iveco Daily 35-150,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2020,150,108651
+VEI-018,EAK9S72,Iveco Daily 35-150,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2019,150,138989
+VEI-019,SET8J16,Iveco Daily 35-150,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2019,150,50480
+VEI-020,ZZS4Q66,VW Delivery 9.170,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2022,150,66562
+VEI-021,MAD6C05,Iveco Daily 35-150,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2020,150,21760
+VEI-022,AQP5V47,Mercedes Accelo 815,Caminhao 3/4 (VUC),Medio,Misto,MEDIO_MISTO,Diesel S10,2018,150,145434
+VEI-023,OST2E98,Volvo FH 460,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2021,600,346811
+VEI-024,KOT3V18,Scania R 450,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2018,600,122495
+VEI-025,UFB8B73,Scania R 450,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2023,600,375799
+VEI-026,AEU8G82,Volvo FH 460,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2023,600,117520
+VEI-027,MIN8N16,Scania R 450,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2019,600,200389
+VEI-028,FIO7Y64,Scania R 450,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2019,600,190807
+VEI-029,QPO1Q84,Volvo FH 460,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2024,600,132371
+VEI-030,HAC7U56,Mercedes Actros 2651,Cavalo mecanico,Pesado,Rodoviario,PESADO_RODOVIARIO,Diesel S10,2024,600,371482

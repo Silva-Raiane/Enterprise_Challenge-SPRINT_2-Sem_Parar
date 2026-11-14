@@ -1,0 +1,368 @@
+[
+  {
+    "id_veiculo": "VEI-001",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3356.55
+  },
+  {
+    "id_veiculo": "VEI-001",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-002",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3245.55
+  },
+  {
+    "id_veiculo": "VEI-002",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-003",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2635.55
+  },
+  {
+    "id_veiculo": "VEI-003",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-004",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3296.65
+  },
+  {
+    "id_veiculo": "VEI-004",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-005",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3507.43
+  },
+  {
+    "id_veiculo": "VEI-005",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-006",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2757.77
+  },
+  {
+    "id_veiculo": "VEI-006",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-007",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3668.39
+  },
+  {
+    "id_veiculo": "VEI-007",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-008",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2844.79
+  },
+  {
+    "id_veiculo": "VEI-008",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-009",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3755.48
+  },
+  {
+    "id_veiculo": "VEI-009",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-010",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3264.08
+  },
+  {
+    "id_veiculo": "VEI-010",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-011",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3029.89
+  },
+  {
+    "id_veiculo": "VEI-011",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-012",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 3232.41
+  },
+  {
+    "id_veiculo": "VEI-012",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-013",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 1922.21
+  },
+  {
+    "id_veiculo": "VEI-013",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-014",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2493.15
+  },
+  {
+    "id_veiculo": "VEI-014",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-015",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2051.09
+  },
+  {
+    "id_veiculo": "VEI-015",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-016",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 1898.55
+  },
+  {
+    "id_veiculo": "VEI-016",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-017",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 1920.84
+  },
+  {
+    "id_veiculo": "VEI-017",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-018",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 1954.16
+  },
+  {
+    "id_veiculo": "VEI-018",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-019",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2362.06
+  },
+  {
+    "id_veiculo": "VEI-019",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-020",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2477.26
+  },
+  {
+    "id_veiculo": "VEI-020",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-021",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 2089.01
+  },
+  {
+    "id_veiculo": "VEI-021",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-022",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 1879.09
+  },
+  {
+    "id_veiculo": "VEI-022",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-023",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 5662.33
+  },
+  {
+    "id_veiculo": "VEI-023",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-024",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 5700.13
+  },
+  {
+    "id_veiculo": "VEI-024",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-025",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 6353.41
+  },
+  {
+    "id_veiculo": "VEI-025",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-026",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 6084.1
+  },
+  {
+    "id_veiculo": "VEI-026",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-027",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 4984.56
+  },
+  {
+    "id_veiculo": "VEI-027",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-028",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 5981.19
+  },
+  {
+    "id_veiculo": "VEI-028",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-029",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 5112.33
+  },
+  {
+    "id_veiculo": "VEI-029",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-030",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": 6655.4
+  },
+  {
+    "id_veiculo": "VEI-030",
+    "ano_exercicio": 2026,
+    "tributo": "Licenciamento",
+    "valor_anual": 154.28
+  },
+  {
+    "id_veiculo": "VEI-007",
+    "ano_exercicio": 2026,
+    "tributo": "IPVA",
+    "valor_anual": -1200.0
+  }
+]

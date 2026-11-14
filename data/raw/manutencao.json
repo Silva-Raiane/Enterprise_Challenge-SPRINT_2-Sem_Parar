@@ -1,0 +1,614 @@
+{
+  "fonte": "Sistema de oficinas (simulado)",
+  "moeda": "BRL",
+  "ordens_servico": [
+    {
+      "os": "OS-00001",
+      "veiculo": "VEI-001",
+      "data": "04/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 494.37
+    },
+    {
+      "os": "OS-00002",
+      "veiculo": "VEI-001",
+      "data": "23/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 1148.83
+    },
+    {
+      "os": "OS-00003",
+      "veiculo": "VEI-002",
+      "data": "15/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 843.95
+    },
+    {
+      "os": "OS-00004",
+      "veiculo": "VEI-003",
+      "data": "08/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 616.09
+    },
+    {
+      "os": "OS-00005",
+      "veiculo": "VEI-004",
+      "data": "27/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 771.5
+    },
+    {
+      "os": "OS-00006",
+      "veiculo": "VEI-005",
+      "data": "31/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": null
+    },
+    {
+      "os": "OS-00007",
+      "veiculo": "VEI-005",
+      "data": "01/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 456.45
+    },
+    {
+      "os": "OS-00008",
+      "veiculo": "VEI-005",
+      "data": "16/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": 1281.82
+    },
+    {
+      "os": "OS-00009",
+      "veiculo": "VEI-006",
+      "data": "14/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 731.99
+    },
+    {
+      "os": "OS-00010",
+      "veiculo": "VEI-006",
+      "data": "21/08/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 2034.91
+    },
+    {
+      "os": "OS-00011",
+      "veiculo": "VEI-007",
+      "data": "27/06/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 2393.43
+    },
+    {
+      "os": "OS-00012",
+      "veiculo": "VEI-007",
+      "data": "01/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 831.71
+    },
+    {
+      "os": "OS-00013",
+      "veiculo": "VEI-007",
+      "data": "18/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 1062.46
+    },
+    {
+      "os": "OS-00014",
+      "veiculo": "VEI-008",
+      "data": "26/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 535.46
+    },
+    {
+      "os": "OS-00015",
+      "veiculo": "VEI-009",
+      "data": "05/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Substituicao de pneus",
+      "valor": 919.14
+    },
+    {
+      "os": "OS-00016",
+      "veiculo": "VEI-009",
+      "data": "13/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 455.08
+    },
+    {
+      "os": "OS-00017",
+      "veiculo": "VEI-010",
+      "data": "26/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 506.21
+    },
+    {
+      "os": "OS-00018",
+      "veiculo": "VEI-011",
+      "data": "19/07/2026",
+      "tipo": "Corretiva",
+      "servico": "Substituicao de pneus",
+      "valor": 1499.21
+    },
+    {
+      "os": "OS-00019",
+      "veiculo": "VEI-011",
+      "data": "27/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 490.4
+    },
+    {
+      "os": "OS-00020",
+      "veiculo": "VEI-012",
+      "data": "03/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 503.49
+    },
+    {
+      "os": "OS-00021",
+      "veiculo": "VEI-013",
+      "data": "14/08/2026",
+      "tipo": "corretiva ",
+      "servico": "Revisao programada",
+      "valor": 2323.8
+    },
+    {
+      "os": "OS-00022",
+      "veiculo": "VEI-013",
+      "data": "22/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 2196.88
+    },
+    {
+      "os": "OS-00023",
+      "veiculo": "VEI-013",
+      "data": "26/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": 2617.64
+    },
+    {
+      "os": "OS-00024",
+      "veiculo": "VEI-014",
+      "data": "22/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 2458.11
+    },
+    {
+      "os": "OS-00025",
+      "veiculo": "VEI-015",
+      "data": "29/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 4176.39
+    },
+    {
+      "os": "OS-00026",
+      "veiculo": "VEI-015",
+      "data": "16/06/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 3451.16
+    },
+    {
+      "os": "OS-00027",
+      "veiculo": "VEI-015",
+      "data": "10/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1858.53
+    },
+    {
+      "os": "OS-00028",
+      "veiculo": "VEI-015",
+      "data": "21/07/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 5809.9
+    },
+    {
+      "os": "OS-00029",
+      "veiculo": "VEI-015",
+      "data": "30/08/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 7176.03
+    },
+    {
+      "os": "OS-00030",
+      "veiculo": "VEI-015",
+      "data": "05/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 4522.47
+    },
+    {
+      "os": "OS-00031",
+      "veiculo": "VEI-015",
+      "data": "27/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 0.0
+    },
+    {
+      "os": "OS-00032",
+      "veiculo": "VEI-016",
+      "data": "12/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 3754.78
+    },
+    {
+      "os": "OS-00033",
+      "veiculo": "VEI-016",
+      "data": "21/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1307.63
+    },
+    {
+      "os": "OS-00034",
+      "veiculo": "VEI-016",
+      "data": "30/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1263.53
+    },
+    {
+      "os": "OS-00035",
+      "veiculo": "VEI-016",
+      "data": "28/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 5248.82
+    },
+    {
+      "os": "OS-00036",
+      "veiculo": "VEI-017",
+      "data": "20/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1255.44
+    },
+    {
+      "os": "OS-00037",
+      "veiculo": "VEI-018",
+      "data": "21/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1995.08
+    },
+    {
+      "os": "OS-00038",
+      "veiculo": "VEI-019",
+      "data": "15/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 2227.22
+    },
+    {
+      "os": "OS-00039",
+      "veiculo": "VEI-020",
+      "data": "29/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1833.82
+    },
+    {
+      "os": "OS-00040",
+      "veiculo": "VEI-020",
+      "data": "31/07/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 5651.09
+    },
+    {
+      "os": "OS-00041",
+      "veiculo": "VEI-020",
+      "data": "31/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1579.98
+    },
+    {
+      "os": "OS-00042",
+      "veiculo": "VEI-021",
+      "data": "25/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 5073.46
+    },
+    {
+      "os": "OS-00043",
+      "veiculo": "VEI-021",
+      "data": "28/06/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de amortecedores",
+      "valor": 4362.78
+    },
+    {
+      "os": "OS-00044",
+      "veiculo": "VEI-021",
+      "data": "05/08/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 2396.97
+    },
+    {
+      "os": "OS-00045",
+      "veiculo": "VEI-021",
+      "data": "23/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1792.19
+    },
+    {
+      "os": "OS-00046",
+      "veiculo": "VEI-022",
+      "data": "19/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 1488.4
+    },
+    {
+      "os": "OS-00047",
+      "veiculo": "VEI-023",
+      "data": "30/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4539.05
+    },
+    {
+      "os": "OS-00048",
+      "veiculo": "VEI-023",
+      "data": "22/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 5613.83
+    },
+    {
+      "os": "OS-00049",
+      "veiculo": "VEI-023",
+      "data": "20/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de amortecedores",
+      "valor": 13343.68
+    },
+    {
+      "os": "OS-00050",
+      "veiculo": "VEI-024",
+      "data": "12/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 3843.97
+    },
+    {
+      "os": "OS-00051",
+      "veiculo": "VEI-024",
+      "data": "05/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4687.26
+    },
+    {
+      "os": "OS-00052",
+      "veiculo": "VEI-025",
+      "data": "06/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 5716.89
+    },
+    {
+      "os": "OS-00053",
+      "veiculo": "VEI-025",
+      "data": "11/08/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 12003.97
+    },
+    {
+      "os": "OS-00054",
+      "veiculo": "VEI-025",
+      "data": "08/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": 14962.49
+    },
+    {
+      "os": "OS-00055",
+      "veiculo": "VEI-025",
+      "data": "03/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 5933.06
+    },
+    {
+      "os": "OS-00056",
+      "veiculo": "VEI-026",
+      "data": "09/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": 9294.28
+    },
+    {
+      "os": "OS-00057",
+      "veiculo": "VEI-026",
+      "data": "28/06/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 19029.58
+    },
+    {
+      "os": "OS-00058",
+      "veiculo": "VEI-026",
+      "data": "18/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 6270.44
+    },
+    {
+      "os": "OS-00059",
+      "veiculo": "VEI-026",
+      "data": "22/07/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de amortecedores",
+      "valor": 20869.99
+    },
+    {
+      "os": "OS-00060",
+      "veiculo": "VEI-026",
+      "data": "20/08/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 21183.58
+    },
+    {
+      "os": "OS-00061",
+      "veiculo": "VEI-026",
+      "data": "14/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 9416.65
+    },
+    {
+      "os": "OS-00062",
+      "veiculo": "VEI-026",
+      "data": "23/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 5107.22
+    },
+    {
+      "os": "OS-00063",
+      "veiculo": "VEI-026",
+      "data": "23/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo na embreagem",
+      "valor": 11645.86
+    },
+    {
+      "os": "OS-00064",
+      "veiculo": "VEI-027",
+      "data": "11/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 3908.7
+    },
+    {
+      "os": "OS-00065",
+      "veiculo": "VEI-027",
+      "data": "03/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo no sistema de arrefecimento",
+      "valor": 9824.84
+    },
+    {
+      "os": "OS-00066",
+      "veiculo": "VEI-027",
+      "data": "06/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 5110.07
+    },
+    {
+      "os": "OS-00067",
+      "veiculo": "VEI-028",
+      "data": "07/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4314.58
+    },
+    {
+      "os": "OS-00068",
+      "veiculo": "VEI-028",
+      "data": "16/08/2026",
+      "tipo": "Corretiva",
+      "servico": "Reparo eletrico",
+      "valor": 6227.16
+    },
+    {
+      "os": "OS-00069",
+      "veiculo": "VEI-028",
+      "data": "05/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 6580.35
+    },
+    {
+      "os": "OS-00070",
+      "veiculo": "VEI-029",
+      "data": "31/05/2026",
+      "tipo": "Corretiva",
+      "servico": "Substituicao de pneus",
+      "valor": 14406.83
+    },
+    {
+      "os": "OS-00071",
+      "veiculo": "VEI-029",
+      "data": "19/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4095.88
+    },
+    {
+      "os": "OS-00072",
+      "veiculo": "VEI-029",
+      "data": "09/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4295.94
+    },
+    {
+      "os": "OS-00073",
+      "veiculo": "VEI-030",
+      "data": "14/07/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 6468.37
+    },
+    {
+      "os": "OS-00074",
+      "veiculo": "VEI-030",
+      "data": "20/10/2026",
+      "tipo": "Preventiva",
+      "servico": "Revisao programada",
+      "valor": 4223.32
+    },
+    {
+      "os": "OS-00075",
+      "veiculo": "VEI-030",
+      "data": "24/10/2026",
+      "tipo": "Corretiva",
+      "servico": "Substituicao de pneus",
+      "valor": 14238.23
+    },
+    {
+      "os": "OS-00013",
+      "veiculo": "VEI-007",
+      "data": "18/09/2026",
+      "tipo": "Corretiva",
+      "servico": "Troca de pastilhas",
+      "valor": 1062.46
+    }
+  ]
+}
