@@ -76,4 +76,4 @@ O diagnóstico informa um **nível de confiança** conforme as categorias dispon
 - Somente dados fictícios; placas aleatórias; nenhum dado pessoal de motorista.
 - Nenhuma senha ou chave no repositório (`.gitignore` para `.env`).
 - `data/raw/` preservado como cópia original para rastreabilidade.
-- Repositório privado, compartilhado só com `fiap-tutoria` e o grupo.
+- Repositório privado, compartilhado só com `fiap-tutoria`.

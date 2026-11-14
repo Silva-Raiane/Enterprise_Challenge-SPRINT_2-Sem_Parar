@@ -18,11 +18,9 @@
 - `Rodrigo Textor de Textor` — RM `574243`
 - `Pedro Victor Pires` — RM `575181`
 
-> **Participação no prêmio Sem Parar:** `[ ] O grupo aceita concorrer`
-
 ---
 
-## 📜 Descrição
+## Descrição
 
 O gestor de frota recebe os custos da operação espalhados: abastecimento numa planilha, pedágio no extrato da tag, manutenção no sistema da oficina, multas em relatórios e impostos no financeiro. Ele tem os dados, mas não consegue responder rápido a duas perguntas: **quanto a minha operação realmente custa** e **onde ela está menos eficiente do que deveria**.
 
@@ -32,7 +30,7 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 
 ---
 
-## 👥 Usuários e necessidades
+## Usuários e necessidades
 
 | Perfil | Necessidade principal | O que a solução entrega |
 |---|---|---|
@@ -40,7 +38,7 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 | **CFO / Liderança** | Visão do custo total e do impacto financeiro | Custo total consolidado, R$/km por grupo, economia potencial (Sprint 3) |
 | **Sem Parar Empresas** | Gerar leads qualificados e melhorar benchmarks | Oportunidades ligadas ao portfólio; base de benchmarks que melhora com o uso |
 
-## 📌 User Stories selecionadas
+## User Stories selecionadas
 
 > ⚠️ Ajustar o código de cada história (`US-xx`) para a numeração oficial da lista da Sem Parar Empresas.
 
@@ -58,7 +56,7 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 
 ---
 
-## 🗂️ Dados
+## Dados
 
 - **Padrão de dados, regras de qualidade e indicadores:** [`docs/padrao_dados.md`](docs/padrao_dados.md)
 - **Gabarito dos erros e ineficiências inseridos de propósito:** [`docs/gabarito_dados_simulados.md`](docs/gabarito_dados_simulados.md)
@@ -80,7 +78,7 @@ Base simulada: **30 veículos**, **6 meses** (mai–out/2026), **3 perfis de fro
 | `multas.csv` | Relatório de infrações | CSV `;` |
 | `impostos.json` | IPVA e licenciamento | JSON |
 
-## 🔎 Proposta de diagnóstico
+## Proposta de diagnóstico
 
 1. **Consolidar:** todos os custos viram linhas no mesmo padrão, com origem rastreável.
 2. **Medir:** R$/km, km/l e % por categoria, por veículo e por mês.
@@ -88,7 +86,7 @@ Base simulada: **30 veículos**, **6 meses** (mai–out/2026), **3 perfis de fro
 4. **Classificar:** por regras de gap (*eficiente / atenção / ineficiente*) e por um modelo supervisionado introdutório; depois, comparar os dois.
 5. **Orientar:** quando faltar dado, informar o nível de confiança e o que precisa ser enviado.
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 Detalhes, módulos e tratamento de dados incompletos: [`docs/arquitetura.md`](docs/arquitetura.md)
 
@@ -104,9 +102,8 @@ flowchart LR
 
 ---
 
-## 🗓️ Planejamento
+## Planejamento
 
-Kanban (Trello): `[link do quadro]`
 
 | Sprint | Entrega | Status |
 |---|---|---|
@@ -118,20 +115,22 @@ Kanban (Trello): `[link do quadro]`
 
 | Frente | Responsável |
 |---|---|
-| ESP32/Wokwi: telemetria + anomalias + CSV exportado | `[ ]` |
-| Ingestão + normalização (Python/Pandas) | `[ ]` |
-| Verificações de qualidade + relatório de inconsistências | `[ ]` |
-| Benchmark, gap e ranking (estatística + gráficos) | `[ ]` |
-| Regras de diagnóstico + modelo supervisionado + comparação | `[ ]` |
-| README, diagrama, Kanban e vídeo | `[ ]` |
+| ESP32/Wokwi: telemetria + anomalias + CSV exportado | `[Rodrigo Textor]` |
+| Ingestão + normalização (Python/Pandas) | `[Pedro Victor Pires]` |
+| Verificações de qualidade + relatório de inconsistências | `[Raiane Sirlene/Pedro Victor]` |
+| Benchmark, gap e ranking (estatística + gráficos) | `[Raiane Sirlene ]` |
+| Regras de diagnóstico + modelo supervisionado + comparação | `[ Raiane Sirlene, Rodrigo Textor]` |
+| README, repositório, diagrama, Kanban e vídeo | `[Raiane Sirlene]` |
 
 ---
 
-## 📁 Estrutura de pastas
+## Estrutura de pastas
 
 ```
-ENTERPRISE CHALLENGE/
+/
 ├── README.md
+├── assets/
+│   └── logo-fiap.png
 ├── data/
 │   └── raw/            # arquivos de entrada simulados (cópia original preservada)
 ├── docs/
@@ -142,7 +141,7 @@ ENTERPRISE CHALLENGE/
     └── gerar_dados_simulados.py
 ```
 
-## 🔧 Como executar o código
+## Como executar o código
 
 Pré-requisito: Python 3.10+ (só biblioteca padrão para gerar os dados; Pandas na Sprint 2).
 
@@ -152,7 +151,7 @@ python src/gerar_dados_simulados.py
 
 Os arquivos são recriados em `data/raw/`. A semente é fixa, então o resultado é sempre o mesmo.
 
-## 📎 Links
+## Links
 
 - Vídeo da Sprint 2: `[link YouTube não listado]`
 
@@ -163,6 +162,6 @@ Os arquivos são recriados em `data/raw/`. A semente é fixa, então o resultado
 
 ---
 
-## 📋 Licença
+## Licença
 
 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/SabrinaOtoni/TEMPLATE-FIAP-GRAD-ON-IA">MODELO GIT FIAP</a> por <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://fiap.com.br">FIAP</a> está licenciado sobre <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
