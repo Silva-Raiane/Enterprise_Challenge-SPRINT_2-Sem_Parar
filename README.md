@@ -13,27 +13,14 @@
 # ENTERPRISE CHALLENGE - SEM PARAR EMPRESAS
 ## Calculadora de Redução de Custos de Frota
 
-## Nome do grupo
-`[NOME DO GRUPO]`
-
-## 👨‍🎓 Integrantes:
+## Integrantes do Grupo:
 - <a href="https://www.linkedin.com/in/raiane-sirlene-silva/">Raiane Sirlene da Silva</a> — RM 575984
-- `[Integrante 2]` — RM `[ ]`
-- `[Integrante 3]` — RM `[ ]`
-- `[Integrante 4]` — RM `[ ]`
-- `[Integrante 5]` — RM `[ ]`
-
-## 👩‍🏫 Professores:
-### Tutor(a)
-- `[Nome do tutor]`
-### Coordenador(a)
-- `[Nome do coordenador]`
-
-> **Participação no prêmio Sem Parar:** `[ ] O grupo aceita concorrer` / `[ ] O grupo NÃO deseja concorrer (solução mantida em sigilo)`
+- `Rodrigo Textor de Textor` — RM `574243`
+- `Pedro Victor Pires` — RM `575181`
 
 ---
 
-## 📜 Descrição
+## Descrição
 
 O gestor de frota recebe os custos da operação espalhados: abastecimento numa planilha, pedágio no extrato da tag, manutenção no sistema da oficina, multas em relatórios e impostos no financeiro. Ele tem os dados, mas não consegue responder rápido a duas perguntas: **quanto a minha operação realmente custa** e **onde ela está menos eficiente do que deveria**.
 
@@ -41,12 +28,12 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 
 > **Evolução:** a Sprint 1 foi entregue de forma enxuta (base de dados, User Stories e arquitetura). A **Sprint 2** transformou esse planejamento em um fluxo funcional: ingestão → qualidade → benchmark → gap → diagnóstico por regras e por modelo, mais a telemetria do ESP32 no Wokwi.
 
-## 🎬 Vídeo da Sprint 2
+## Vídeo da Sprint 2
 `[link do YouTube (não listado)]`
 
 ---
 
-## 👥 Usuários e necessidades
+## Usuários e necessidades
 
 | Perfil | Necessidade principal | O que a solução entrega |
 |---|---|---|
@@ -54,7 +41,7 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 | **CFO / Liderança** | Visão do custo total e do impacto financeiro | Custo total consolidado, R$/km por grupo, economia potencial (Sprint 3) |
 | **Sem Parar Empresas** | Gerar leads qualificados e melhorar benchmarks | Oportunidades ligadas ao portfólio; base de benchmarks que melhora com o uso |
 
-## 📌 User Stories selecionadas
+## User Stories selecionadas
 
 > ⚠️ Ajustar o código de cada história (`US-xx`) para a numeração oficial da lista da Sem Parar Empresas.
 
@@ -72,7 +59,7 @@ A **Calculadora de Redução de Custos de Frota** recebe esses arquivos em forma
 
 ---
 
-## 🗂️ Dados
+## Dados
 
 - **Padrão de dados, regras de qualidade e indicadores:** [`docs/padrao_dados.md`](docs/padrao_dados.md)
 - **Gabarito dos erros e ineficiências inseridos de propósito:** [`docs/gabarito_dados_simulados.md`](docs/gabarito_dados_simulados.md)
@@ -94,7 +81,7 @@ Base simulada: **30 veículos**, **6 meses** (mai–out/2026), **3 perfis de fro
 | `multas.csv` | Relatório de infrações | CSV `;` |
 | `impostos.json` | IPVA e licenciamento | JSON |
 
-## 🔎 Proposta de diagnóstico
+## Proposta de diagnóstico
 
 1. **Consolidar:** todos os custos viram linhas no mesmo padrão, com origem rastreável.
 2. **Medir:** R$/km, km/l e % por categoria, por veículo e por mês.
@@ -102,7 +89,7 @@ Base simulada: **30 veículos**, **6 meses** (mai–out/2026), **3 perfis de fro
 4. **Classificar:** por regras de gap (*eficiente / atenção / ineficiente*) e por um modelo supervisionado introdutório; depois, comparar os dois.
 5. **Orientar:** quando faltar dado, informar o nível de confiança e o que precisa ser enviado.
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 Detalhes, módulos e tratamento de dados incompletos: [`docs/arquitetura.md`](docs/arquitetura.md)
 
@@ -118,7 +105,7 @@ flowchart LR
 
 ---
 
-# 🚀 Sprint 2 — Inteligência e Diagnóstico
+# Sprint 2 — Inteligência e Diagnóstico
 
 Demonstração passo a passo: [`src/sprint2_demo.ipynb`](src/sprint2_demo.ipynb) · Pipeline: `python src/main.py`
 
@@ -264,26 +251,21 @@ Arquivos: [`comparacao_regras_modelo.csv`](data/processed/comparacao_regras_mode
 
 ---
 
-## 🗓️ Planejamento
+### Divisão da Sprint 2
 
-Kanban (Trello): `[link do quadro]` · Cartões prontos para copiar: [`docs/kanban.md`](docs/kanban.md)
+| Frente | Responsável |
+|---|---|
+| ESP32/Wokwi: telemetria + anomalias + CSV exportado | `[Rodrigo Textor]` |
+| Ingestão + normalização (Python/Pandas) | `[Pedro Victor Pires]` |
+| Verificações de qualidade + relatório de inconsistências | `[Raiane Sirlene/Pedro Victor]` |
+| Benchmark, gap e ranking (estatística + gráficos) | `[Raiane Sirlene ]` |
+| Regras de diagnóstico + modelo supervisionado + comparação | `[ Raiane Sirlene, Rodrigo Textor]` |
+| README, repositório, diagrama, Kanban e vídeo | `[Raiane Sirlene]` |
 
-| Sprint | Entrega | Status |
-|---|---|---|
-| 1 | Base: usuários, User Stories, padrão de dados, dados simulados, arquitetura | ✅ (enxuta) |
-| 2 | Ingestão, qualidade, benchmark, gap, regras, modelo, ESP32 | ✅ |
-| 3 | Economia em R$, recomendações ligadas ao portfólio, relatório gestor/CFO | ⏳ |
-
-**Pendente antes da entrega da Sprint 2:** captura real do Monitor Serial, print e link do Wokwi, vídeo, nomes do grupo.
-
-**Responsáveis pela Sprint 3:** `[preencher em docs/kanban.md]`
-
----
-
-## 📁 Estrutura de pastas
+## Estrutura de pastas
 
 ```
-ENTERPRISE CHALLENGE/
+main/
 ├── README.md
 ├── requirements.txt
 ├── data/
@@ -316,7 +298,7 @@ ENTERPRISE CHALLENGE/
         └── diagram.json
 ```
 
-## 🔧 Como executar o código
+## Como executar o código
 
 Pré-requisitos: Python 3.10+ e as bibliotecas de `requirements.txt` (pandas, numpy, scikit-learn, matplotlib). Funciona localmente ou no Google Colab.
 
@@ -343,13 +325,12 @@ Acuracia arvore: 91.7% | baseline: 66.7% | MLP (Ir Alem): 90.0%
 
 ESP32: ver [`docs/esp32_wokwi.md`](docs/esp32_wokwi.md).
 
-## 📎 Links
+## Links
 
 - Vídeo da Sprint 2: `[link YouTube não listado]`
 - Projeto Wokwi: `[link do Wokwi]`
-- Kanban: `[link do Trello]`
 
-## 🗃 Histórico de lançamentos
+## Histórico de lançamentos
 
 * 0.2.0 - `[data da entrega]`
     * Sprint 2: pipeline funcional (ingestão, normalização, qualidade, indicadores, benchmark, gap, diagnóstico por regras, árvore de decisão + MLP), ESP32 no Wokwi com detecção de anomalias, gráficos e notebook de demonstração.
@@ -358,6 +339,6 @@ ESP32: ver [`docs/esp32_wokwi.md`](docs/esp32_wokwi.md).
 
 ---
 
-## 📋 Licença
+## Licença
 
 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/SabrinaOtoni/TEMPLATE-FIAP-GRAD-ON-IA">MODELO GIT FIAP</a> por <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://fiap.com.br">FIAP</a> está licenciado sobre <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
