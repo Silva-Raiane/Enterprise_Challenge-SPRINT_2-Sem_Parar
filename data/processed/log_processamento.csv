@@ -1,0 +1,7 @@
+arquivo,formato,linhas_lidas,md5,processado_em
+cadastro_frota.csv,CSV,30,5e7341c7d4ef91ab238e5a6c439833e7,2026-11-14 12:17:04
+combustivel.csv,CSV,1442,84b1474c0b2773cfc890fcc421c876dc,2026-11-14 12:17:04
+manutencao.json,JSON,76,5d42713ec7329d7aa0e65270781f2747,2026-11-14 12:17:04
+pedagio.txt,TXT,3285,7c5cedf75a4df91c0de19f35ed614b53,2026-11-14 12:17:04
+multas.csv,CSV,51,305d6cbb89767e2d0085dda47b7e72e1,2026-11-14 12:17:04
+impostos.json,JSON,61,932091f1a19f43a36f3495007a9dfc17,2026-11-14 12:17:04

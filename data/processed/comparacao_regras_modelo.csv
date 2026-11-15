@@ -1,0 +1,31 @@
+id_veiculo,grupo_benchmark,nivel_regras,motivo_regras,nivel_modelo,concordam,ambos_alertam
+VEI-001,LEVE_URBANO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-002,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-003,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-004,LEVE_URBANO,Ineficiente,custo/km +20% vs grupo; consumo 29% pior que o grupo,Ineficiente,True,True
+VEI-005,LEVE_URBANO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-006,LEVE_URBANO,Atenção,"manutenção +177% (excesso R$ 1,770)",Eficiente,False,False
+VEI-007,LEVE_URBANO,Atenção,"custo/km +19% vs grupo; manutenção +293% (excesso R$ 3,196)",Atenção,True,True
+VEI-008,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-009,LEVE_URBANO,Atenção,"custo/km +22% vs grupo; multas +2052% (excesso R$ 3,540)",Atenção,True,True
+VEI-010,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-011,LEVE_URBANO,Atenção,manutenção +101% (excesso R$ 998),Eficiente,False,False
+VEI-012,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-013,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-014,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-015,MEDIO_MISTO,Ineficiente,"custo/km +52% vs grupo; manutenção +460% (excesso R$ 22,172)",Atenção,False,True
+VEI-016,MEDIO_MISTO,Atenção,"manutenção +129% (excesso R$ 6,514)",Atenção,True,True
+VEI-017,MEDIO_MISTO,Atenção,consumo 15% pior que o grupo,Eficiente,False,False
+VEI-018,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-019,MEDIO_MISTO,Atenção,"pedágio +307% (excesso R$ 6,512)",Eficiente,False,False
+VEI-020,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-021,MEDIO_MISTO,Atenção,"custo/km +17% vs grupo; manutenção +178% (excesso R$ 8,723)",Atenção,True,True
+VEI-022,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-023,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-024,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-025,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-026,PESADO_RODOVIARIO,Ineficiente,"custo/km +61% vs grupo; consumo 20% pior que o grupo; manutenção +355% (excesso R$ 80,200)",Ineficiente,True,True
+VEI-027,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False
+VEI-028,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-029,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False
+VEI-030,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False

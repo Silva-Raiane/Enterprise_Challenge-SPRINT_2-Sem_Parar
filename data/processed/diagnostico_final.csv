@@ -1,0 +1,31 @@
+id_veiculo,grupo_benchmark,nivel_regras,motivo_regras,nivel_modelo,concordam,ambos_alertam,custo_por_km,ref_custo_por_km,gap_custo_km_%,consumo_km_l,ref_consumo_km_l,gap_consumo_%,excesso_total_R$,pct_anomalia
+VEI-001,LEVE_URBANO,Eficiente,dentro da referência do grupo,Atenção,False,False,0.8334,0.8358,-0.0028,10.4165,10.4935,0.0073,832.0112,
+VEI-002,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False,0.7962,0.8358,-0.0473,10.4888,10.4935,0.0004,536.475,
+VEI-003,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False,0.7458,0.8358,-0.1076,10.4243,10.4935,0.0066,185.7254,
+VEI-004,LEVE_URBANO,Ineficiente,custo/km +20% vs grupo; consumo 29% pior que o grupo,Ineficiente,True,True,1.0047,0.8358,0.2022,7.4301,10.4935,0.2919,4234.5072,25.0
+VEI-005,LEVE_URBANO,Eficiente,dentro da referência do grupo,Atenção,False,False,0.8381,0.8358,0.0028,10.5116,10.4935,-0.0017,1023.8085,
+VEI-006,LEVE_URBANO,Atenção,"manutenção +177% (excesso R$ 1,770)",Eficiente,False,False,0.8869,0.8358,0.0612,10.5503,10.4935,-0.0054,1790.78,
+VEI-007,LEVE_URBANO,Atenção,"custo/km +19% vs grupo; manutenção +293% (excesso R$ 3,196)",Atenção,True,True,0.9944,0.8358,0.1898,10.4563,10.4935,0.0035,3594.174,
+VEI-008,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False,0.7202,0.8358,-0.1383,10.5573,10.4935,-0.0061,0.0,
+VEI-009,LEVE_URBANO,Atenção,"custo/km +22% vs grupo; multas +2052% (excesso R$ 3,540)",Atenção,True,True,1.0166,0.8358,0.2164,10.4982,10.4935,-0.0004,4027.4472,
+VEI-010,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False,0.7376,0.8358,-0.1174,10.5276,10.4935,-0.0032,0.0,
+VEI-011,LEVE_URBANO,Atenção,manutenção +101% (excesso R$ 998),Eficiente,False,False,0.8612,0.8358,0.0305,10.4662,10.4935,0.0026,1195.2104,
+VEI-012,LEVE_URBANO,Eficiente,dentro da referência do grupo,Eficiente,True,False,0.7363,0.8358,-0.119,10.5789,10.4935,-0.0081,0.0,1.7
+VEI-013,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Atenção,False,False,1.2438,1.2606,-0.0134,6.8374,6.7796,-0.0085,2303.811,
+VEI-014,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False,1.1075,1.2606,-0.1215,6.768,6.7796,0.0017,392.868,
+VEI-015,MEDIO_MISTO,Ineficiente,"custo/km +52% vs grupo; manutenção +460% (excesso R$ 22,172)",Atenção,False,True,1.9138,1.2606,0.5181,6.8209,6.7796,-0.0061,22210.717,
+VEI-016,MEDIO_MISTO,Atenção,"manutenção +129% (excesso R$ 6,514)",Atenção,True,True,1.3745,1.2606,0.0903,6.7505,6.7796,0.0043,6730.6309,
+VEI-017,MEDIO_MISTO,Atenção,consumo 15% pior que o grupo,Eficiente,False,False,1.2208,1.2606,-0.0316,5.7726,6.7796,0.1485,4261.552,18.3
+VEI-018,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False,1.0767,1.2606,-0.1459,6.7969,6.7796,-0.0025,142.265,
+VEI-019,MEDIO_MISTO,Atenção,"pedágio +307% (excesso R$ 6,512)",Eficiente,False,False,1.3141,1.2606,0.0424,6.7854,6.7796,-0.0008,6693.7245,
+VEI-020,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Atenção,False,False,1.2775,1.2606,0.0134,6.7649,6.7796,0.0022,3856.5714,
+VEI-021,MEDIO_MISTO,Atenção,"custo/km +17% vs grupo; manutenção +178% (excesso R$ 8,723)",Atenção,True,True,1.4732,1.2606,0.1686,6.7915,6.7796,-0.0017,8965.2322,
+VEI-022,MEDIO_MISTO,Eficiente,dentro da referência do grupo,Eficiente,True,False,1.0677,1.2606,-0.1531,6.7739,6.7796,0.0008,159.0568,
+VEI-023,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False,2.9165,2.9312,-0.005,2.5918,2.6018,0.0039,749.8998,
+VEI-024,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False,2.7329,2.9312,-0.0677,2.5993,2.6018,0.001,610.5672,
+VEI-025,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False,3.2026,2.9312,0.0926,2.6168,2.6018,-0.0057,17844.3322,
+VEI-026,PESADO_RODOVIARIO,Ineficiente,"custo/km +61% vs grupo; consumo 20% pior que o grupo; manutenção +355% (excesso R$ 80,200)",Ineficiente,True,True,4.73,2.9312,0.6137,2.0931,2.6018,0.1955,118067.5531,56.7
+VEI-027,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False,2.8739,2.9312,-0.0195,2.6118,2.6018,-0.0038,213.1107,
+VEI-028,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False,2.8613,2.9312,-0.0238,2.6025,2.6018,-0.0002,806.52,
+VEI-029,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Eficiente,True,False,2.9459,2.9312,0.005,2.6026,2.6018,-0.0003,728.4159,
+VEI-030,PESADO_RODOVIARIO,Eficiente,dentro da referência do grupo,Atenção,False,False,2.9586,2.9312,0.0093,2.6012,2.6018,0.0002,3799.4836,

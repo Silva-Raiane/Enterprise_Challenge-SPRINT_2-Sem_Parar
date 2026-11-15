@@ -80,12 +80,12 @@ Todas as fontes de custo viram **uma linha por lançamento** neste formato:
 
 | Código | Verificação | Tratamento planejado |
 |---|---|---|
-| Q1 | Valor negativo indevido | Sinalizar e excluir do cálculo |
-| Q2 | Campo obrigatório vazio (`id_veiculo`, `valor`, `data`) | Descartar se não houver como recuperar |
+| Q1 | Valor negativo indevido | Combustível: **corrigido** (sinal invertido; litros × preço confirmam o valor). Impostos: **descartado** se já existe lançamento positivo do mesmo tributo |
+| Q2 | Campo obrigatório vazio (`id_veiculo`, `valor`, `data`) | `id_veiculo` de combustível: **recuperado pelo odômetro** quando só um veículo "encaixa" na sequência; caso contrário, descartado |
 | Q3 | Registro duplicado (todas as colunas iguais / mesma OS) | Manter o primeiro, descartar o restante |
-| Q4 | Veículo ou placa inexistente no cadastro | Sinalizar, fora do benchmark |
-| Q5 | Litros maiores que a capacidade do tanque | Sinalizar (provável erro de digitação) |
-| Q6 | Odômetro menor que o anterior | Sinalizar, não usar no cálculo de km |
+| Q4 | Veículo ou placa inexistente no cadastro | Descartado do benchmark e listado para o gestor |
+| Q5 | Litros maiores que a capacidade do tanque | **Corrigido**: litros = mediana do veículo, valor = litros × preço do litro |
+| Q6 | Odômetro menor que o anterior | Sinalizado: custo e litros mantidos, odômetro ignorado no cálculo de km |
 | Q7 | Data inválida ou fora do período | Descartar |
 | Q8 | Categoria fora do padrão (caixa, espaços, sinônimos) | Corrigir (`strip().lower()` + dicionário) |
 | Q9 | Valor zero em custo | Sinalizar como suspeito |

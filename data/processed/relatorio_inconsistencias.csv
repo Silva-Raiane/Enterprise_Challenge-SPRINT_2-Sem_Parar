@@ -1,0 +1,15 @@
+regra,fonte_arquivo,linha_origem,id_registro,id_veiculo,problema,tratamento
+Q3,combustivel.csv,1442,COMB-1442,VEI-001,Registro duplicado,Descartado (mantida a 1a ocorrencia)
+Q7,combustivel.csv,152,COMB-152,VEI-004,Data invalida,Descartado
+Q2,combustivel.csv,42,COMB-42,VEI-001,id_veiculo vazio,Corrigido: recuperado pelo odometro (VEI-001)
+Q4,combustivel.csv,1443,COMB-1443,VEI-099,Veiculo/placa nao existe no cadastro,Descartado do benchmark (avisar o gestor)
+Q1,combustivel.csv,27,COMB-27,VEI-001,Valor negativo,Corrigido: sinal invertido (litros x preco confirmam o valor positivo)
+Q5,combustivel.csv,82,COMB-82,VEI-002,980 L > tanque de 55 L,Corrigido: litros = mediana do veiculo (39.1 L) e valor recalculado
+Q6,combustivel.csv,122,COMB-122,VEI-003,Odometro 93693 menor que leitura anterior (95193),"Sinalizado: custo e litros mantidos, odometro ignorado no calculo de km"
+Q3,manutencao.json,76,MAN-76,VEI-007,Registro duplicado,Descartado (mantida a 1a ocorrencia)
+Q2,manutencao.json,6,MAN-6,VEI-005,Valor vazio,Descartado (sem como recuperar)
+Q8,manutencao.json,21,MAN-21,VEI-013,Tipo de manutencao fora do padrao,"Corrigido: texto padronizado (minusculo, sem espacos)"
+Q9,manutencao.json,31,MAN-31,VEI-015,Custo com valor zero,"Sinalizado (mantido, conferir com a oficina)"
+Q4,pedagio.txt,54,PED-54,ZZZ9Z99,Veiculo/placa nao existe no cadastro,Descartado do benchmark (avisar o gestor)
+Q3,multas.csv,52,MUL-52,VEI-002,Registro duplicado,Descartado (mantida a 1a ocorrencia)
+Q1,impostos.json,61,IMP-61,VEI-007,Valor negativo,Descartado: ja existe lancamento positivo do mesmo tributo

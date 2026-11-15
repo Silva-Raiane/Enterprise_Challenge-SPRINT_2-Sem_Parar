@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "author": "Grupo Sem Parar - FIAP",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "potVel", "top": -160, "left": -260, "attrs": { "label": "Velocidade" } },
+    { "type": "wokwi-potentiometer", "id": "potRpm", "top": -160, "left": -150, "attrs": { "label": "RPM" } },
+    { "type": "wokwi-potentiometer", "id": "potComb", "top": -160, "left": -40, "attrs": { "label": "Combustivel" } },
+    { "type": "wokwi-potentiometer", "id": "potTemp", "top": -160, "left": 70, "attrs": { "label": "Temperatura" } },
+    { "type": "wokwi-pushbutton", "id": "btn", "top": 230, "left": -200, "attrs": { "color": "blue", "label": "Trocar veiculo" } },
+    { "type": "wokwi-led", "id": "ledOk", "top": 20, "left": 220, "attrs": { "color": "green", "label": "Normal" } },
+    { "type": "wokwi-led", "id": "ledAlerta", "top": 20, "left": 290, "attrs": { "color": "red", "label": "Anomalia" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 120, "left": 200, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 120, "left": 270, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-buzzer", "id": "bz", "top": 200, "left": 260, "attrs": { "volume": "0.2" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "potVel:VCC", "esp:3V3", "red", [] ],
+    [ "potVel:GND", "esp:GND.1", "black", [] ],
+    [ "potVel:SIG", "esp:34", "green", [] ],
+
+    [ "potRpm:VCC", "esp:3V3", "red", [] ],
+    [ "potRpm:GND", "esp:GND.1", "black", [] ],
+    [ "potRpm:SIG", "esp:35", "green", [] ],
+
+    [ "potComb:VCC", "esp:3V3", "red", [] ],
+    [ "potComb:GND", "esp:GND.1", "black", [] ],
+    [ "potComb:SIG", "esp:32", "green", [] ],
+
+    [ "potTemp:VCC", "esp:3V3", "red", [] ],
+    [ "potTemp:GND", "esp:GND.1", "black", [] ],
+    [ "potTemp:SIG", "esp:33", "green", [] ],
+
+    [ "btn:1.l", "esp:4", "blue", [] ],
+    [ "btn:2.l", "esp:GND.2", "black", [] ],
+
+    [ "esp:25", "r1:1", "green", [] ],
+    [ "r1:2", "ledOk:A", "green", [] ],
+    [ "ledOk:C", "esp:GND.3", "black", [] ],
+
+    [ "esp:26", "r2:1", "orange", [] ],
+    [ "r2:2", "ledAlerta:A", "orange", [] ],
+    [ "ledAlerta:C", "esp:GND.3", "black", [] ],
+
+    [ "esp:27", "bz:2", "purple", [] ],
+    [ "bz:1", "esp:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}

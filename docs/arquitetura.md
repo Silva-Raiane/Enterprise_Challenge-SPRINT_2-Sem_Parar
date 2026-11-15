@@ -42,23 +42,43 @@ flowchart LR
 
 | Módulo | Responsabilidade | Sprint |
 |---|---|---|
-| `gerar_dados_simulados.py` | Cria as fontes brutas com erros plantados | 1 ✅ |
-| `ingestao.py` | Lê CSV/TXT/JSON, registra quais arquivos foram processados | 2 |
-| `normalizacao.py` | Converte tudo para o padrão único (`padrao_dados.md`) | 2 |
-| `qualidade.py` | Aplica Q1–Q9 e gera `relatorio_inconsistencias.csv` | 2 |
-| `indicadores.py` | km, km/l, R$/km, participação % | 2 |
-| `benchmark.py` | Estatísticas por grupo, gap e ranking | 2 |
-| `diagnostico_regras.py` | Classificação por limites de gap | 2 |
-| `modelo_eficiencia.py` | Classificação supervisionada + avaliação | 2 |
-| `esp32/` (Wokwi) | Leituras + detecção de anomalias | 2 |
-| `economia.py` · `recomendacoes.py` | Economia em R$ e plano de ação | 3 |
+| Camada | Módulo | Responsabilidade | Status |
+|---|---|---|---|
+| Dados | `gerar_dados_simulados.py` | Cria as fontes brutas com erros plantados | ✅ funcional (dados simulados) |
+| Dados | `ingestao.py` | Lê CSV/TXT/JSON, marca a origem de cada linha e grava `log_processamento.csv` | ✅ funcional |
+| Dados | `telemetria.py` | Lê o CSV do Monitor Serial do ESP32 e resume as anomalias | ✅ funcional (exemplo até a captura real) |
+| Dados | `esp32/sketch.ino` + `diagram.json` | Leituras no Wokwi + detecção de anomalias | ✅ funcional no simulador |
+| Processamento | `normalizacao.py` | Converte tudo para o padrão único (`padrao_dados.md`) | ✅ funcional |
+| Processamento | `qualidade.py` | Aplica Q1–Q9 e gera `relatorio_inconsistencias.csv` | ✅ funcional |
+| Análise | `indicadores.py` | km, km/l, R$/km, participação % (veículo-mês e veículo) | ✅ funcional |
+| Análise | `benchmark.py` | Estatísticas por grupo, gap, rankings e correlação | ✅ funcional |
+| Diagnóstico | `diagnostico_regras.py` | Classificação Eficiente / Atenção / Ineficiente | ✅ funcional |
+| Diagnóstico | `modelo_eficiencia.py` | Árvore de decisão + avaliação + MLP (Ir Além) | ✅ funcional |
+| Apresentação | `graficos.py` · `main.py` · `sprint2_demo.ipynb` | Gráficos, orquestração e demonstração | ✅ funcional |
+| — | `economia.py` · `recomendacoes.py` | Economia em R$ e plano de ação | ⏳ Sprint 3 |
+
+**O que ainda é simulado:** todas as fontes de custo (fictícias), as leituras do ESP32 (potenciômetros no Wokwi) e o arquivo de telemetria de exemplo, até ser substituído pela captura real do Monitor Serial.
 
 ## Fluxo de pastas de dados
 
 ```
 data/raw/        → arquivos de entrada originais (NUNCA editados à mão: cópia preservada)
-data/processed/  → custos_padronizados.csv, indicadores, benchmark, diagnóstico
 data/telemetria/ → CSV exportado do Monitor Serial do Wokwi
+data/processed/  → saídas geradas pelo pipeline:
+    log_processamento.csv          arquivos lidos, formato, linhas, hash MD5
+    custos_padronizados.csv/.json  base integrada no padrão único
+    relatorio_inconsistencias.csv  problema encontrado + tratamento aplicado
+    indicadores_veiculo_mes.csv    indicadores por veículo e mês
+    indicadores_veiculo.csv        indicadores do período
+    benchmark_grupos.csv           média, mediana, quartis por grupo
+    gaps_veiculo.csv               gap absoluto e % por indicador e categoria
+    ranking_gap_veiculos.csv       ranking por veículo
+    ranking_gap_categorias.csv     ranking veículo × categoria (excesso em R$)
+    base_modelo.csv                atributos + rótulo do modelo
+    previsoes_teste.csv            previsões do modelo no teste
+    comparacao_regras_modelo.csv   regras × modelo por veículo
+    resumo_telemetria.csv          anomalias por veículo
+    diagnostico_final.csv          tudo junto por veículo
 ```
 
 ## Dados incompletos (proposta)
@@ -76,4 +96,4 @@ O diagnóstico informa um **nível de confiança** conforme as categorias dispon
 - Somente dados fictícios; placas aleatórias; nenhum dado pessoal de motorista.
 - Nenhuma senha ou chave no repositório (`.gitignore` para `.env`).
 - `data/raw/` preservado como cópia original para rastreabilidade.
-- Repositório privado, compartilhado só com `fiap-tutoria`.
+- Repositório privado, compartilhado só com `fiap-tutoria` e o grupo.
